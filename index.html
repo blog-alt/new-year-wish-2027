@@ -238,6 +238,77 @@ button,input{font:inherit}
   .flip .new{transform:none;opacity:1}.flip .old{opacity:0}
 }
 
+
+   
+/* GLOBAL OVERFLOW FIX */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: clip;
+}
+
+/* RESPONSIVE IMAGES */
+img,
+video,
+iframe {
+    max-width: 100%;
+    height: auto;
+}
+
+/* PREVENT ELEMENTS FROM EXCEEDING SCREEN */
+.container,
+section,
+header,
+footer,
+main {
+    max-width: 100%;
+}
+
+/* RESPONSIVE CONTENT */
+.row,
+.flex-container {
+    flex-wrap: wrap;
+    min-width: 0;
+}
+
+.col,
+.column,
+.card {
+    min-width: 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h1 {
+        font-size: clamp(1.7rem, 7vw, 2.5rem);
+    }
+
+    img,
+    video {
+        max-width: 100%;
+    }
+}
+
 </style>
 <!-- ========================================================
      ADSTERRA POPUNDER (optional)
